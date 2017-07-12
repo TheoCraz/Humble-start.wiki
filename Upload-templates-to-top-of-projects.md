@@ -1,4 +1,4 @@
-Create the foundation of your project with the correct structure and technology. 
+Editing templates to top of project to create the foundation of your project with the correct structure and technology. 
 Look at what is available for use privately at no cost 
 Create a document on where to find what and how to make use of it. 
 Set up diagrams to indicate flow throughout the process 
